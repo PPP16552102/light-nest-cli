@@ -5,7 +5,10 @@
   "main": "index.js",
   "scripts": {
     "format": "oxfmt",
-    "lint": "eslint --cache . --concurrency auto"
+    "lint": "eslint --cache . --concurrency auto",
+    "execute:create-nest": "pnpm --filter create-nest run execute",
+    "dev:create-nest": "pnpm --filter create-nest run dev",
+    "build:create-nest": "pnpm --filter create-nest run build"
   },
   "keywords": [],
   "author": "",
@@ -15,7 +18,6 @@
     "@eslint/js": "catalog:",
     "typescript-eslint": "catalog:",
     "eslint": "catalog:",
-    "oxfmt": "catalog:",
-    "mri": "catalog:"
+    "oxfmt": "catalog:"
   }
 }

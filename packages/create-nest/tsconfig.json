@@ -1,5 +1,5 @@
 {
-  "include": ["src", "__tests__"],
+  "include": ["tsdown.config.ts", "src", "__tests__"],
   "compilerOptions": {
     "rootDir": "..", // imports 'packages/vite/rollupLicensePlugin.ts'
     "outDir": "dist",

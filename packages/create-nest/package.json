@@ -1,20 +1,31 @@
 {
   "name": "create-nest",
   "version": "0.1.0",
-  "description": "",
+  "description": "nest cli",
   "type": "module",
+  "author": "Scopter",
+  "license": "ISC",
   "bin": {
     "create-nest": "index.js",
     "cna": "index.js"
   },
+  "files": [
+    "index.js",
+    "dist"
+  ],
   "scripts": {
-    "build": "tsc"
+    "dev": "tsdown --watch",
+    "build": "tsdown",
+    "typecheck": "tsc",
+    "execute": "node index.js"
   },
   "keywords": [],
-  "author": "",
-  "license": "ISC",
   "packageManager": "pnpm@10.14.0",
   "devDependencies": {
-    "@types/node": "catalog:"
+    "@types/node": "catalog:",
+    "@clack/prompts": "catalog:",
+    "@vercel/detect-agent": "catalog:",
+    "mri": "catalog:",
+    "tsdown": "catalog:"
   }
 }
