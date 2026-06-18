@@ -1,0 +1,20 @@
+{
+  "name": "create-nest",
+  "version": "0.1.0",
+  "description": "",
+  "type": "module",
+  "bin": {
+    "create-nest": "index.js",
+    "cna": "index.js"
+  },
+  "scripts": {
+    "build": "tsc"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.14.0",
+  "devDependencies": {
+    "@types/node": "catalog:"
+  }
+}

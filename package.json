@@ -1,0 +1,21 @@
+{
+  "name": "@light-nest/light-nest-monorepo",
+  "version": "0.1.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "format": "oxfmt",
+    "lint": "eslint --cache . --concurrency auto"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.14.0",
+  "devDependencies": {
+    "@eslint/js": "catalog:",
+    "typescript-eslint": "catalog:",
+    "eslint": "catalog:",
+    "oxfmt": "catalog:",
+    "mri": "catalog:"
+  }
+}
